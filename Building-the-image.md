@@ -1,8 +1,10 @@
 # Checkout the right branch:
 ## stretch_wlanthermo for default image:
 ```git clone -b stretch_wlanthermo https://github.com/WLANThermo/pi-gen.git
+
 ## stretch_wlanthermo_dev for development version:
 ```git clone -b stretch_wlanthermo_dev https://github.com/WLANThermo/pi-gen.git
+
 ## stretch_wlanthermo_local for local provided package file:
 ```git clone -b stretch_wlanthermo_local https://github.com/WLANThermo/pi-gen.git
 
