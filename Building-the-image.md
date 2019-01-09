@@ -11,8 +11,10 @@ Copy package file wlanthermo-*.deb to stage3/02-install-package/files/
 
 # Create config file
 Change image name and apt cache as needed
-`IMG_NAME=wlanthermo
-APT_PROXY=http://192.168.10.2:3142`
+`
+IMG_NAME=wlanthermo
+APT_PROXY=http://192.168.10.2:3142
+`
 
 # Start image build
 ```./build-docker
