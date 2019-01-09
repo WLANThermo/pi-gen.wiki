@@ -20,7 +20,4 @@ APT_PROXY=http://192.168.10.2:3142
 # Start image build
 `./build-docker`
 
-
-## Building a custom image
-
 finished image is in `deploy/image_XXXX-XX-XX-wlanthermo.xz.xz`
